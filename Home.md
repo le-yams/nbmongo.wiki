@@ -1,0 +1,1 @@
+Welcome to the netbeans-mongodb wiki!
