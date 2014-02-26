@@ -1,4 +1,6 @@
 # Mongo Shell
+Since NBMongo 1.3.0
+
 If you have the mongo executable installed on your system, it is possible to open a mongo shell window for your connections directly in the NetBeans IDE.
 
 ## Configuration
