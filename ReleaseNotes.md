@@ -9,7 +9,7 @@ Bugfixes
 
 Features
 --------
-* rewrite the collection query result tree table view using a "real" tree table.
+* full rewriting of the collection query result tree table view (using a "real" tree table now)
 * adding a flat table view for collection query result
 * collection window name title and tooltip improved
 * add edit/delete document actions in collection result views context menu
