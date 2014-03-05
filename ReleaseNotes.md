@@ -13,6 +13,7 @@ Features
 * adding a flat table view for collection query result
 * collection window name title and tooltip improved
 * add edit/delete document actions in collection result views context menu
+* add a button in options to restore default json rendering values
 
 
 
