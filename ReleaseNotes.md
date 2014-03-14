@@ -1,4 +1,4 @@
-NBMongo 1.4.0-SNAPSHOT
+NBMongo 1.4.0
 =============
 
 Bugfixes
