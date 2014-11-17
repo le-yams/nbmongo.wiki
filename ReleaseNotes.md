@@ -1,3 +1,24 @@
+NBMongo 1.5.0 (not released yet)
+=============
+
+Bugfixes
+--------
+* fix npe when rendering arrays of objects in tree table
+* fix issue on collection renaming (collection view was not updated)
+
+Features
+--------
+* Json document editor can be scrolled
+* add quick edit for json properties/values in tree table
+* add search feature in json document editor
+* document update no longer reload all results
+* add create database action on connection node
+* add drop database action on DB node
+* add indicators to specify if node is a json object/array in tree table
+* set connection node tooltip as connection mongo uri
+
+
+
 NBMongo 1.4.0
 =============
 
