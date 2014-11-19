@@ -16,7 +16,7 @@ Features
 * add drop database action on DB node
 * add indicators to specify if node is a json object/array in tree table
 * set connection node tooltip as connection mongo uri
-* add some support for more native tools (mongodump, mongorestore, mongotop)
+* add some support for more native tools (mongo dump/restore/top)
 
 
 
