@@ -1,4 +1,4 @@
-NBMongo 1.5.0 (not released yet)
+NBMongo 8.0.0 (not released yet)
 =============
 
 Bugfixes
