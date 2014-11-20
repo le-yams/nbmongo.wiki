@@ -5,10 +5,10 @@ Bugfixes
 --------
 * fix npe when rendering arrays of objects in tree table
 * fix issue on collection renaming (collection view was not updated)
+* Json document editor is now scrollable
 
 Features
 --------
-* Json document editor can be scrolled
 * add quick edit for json properties/values in tree table
 * add search feature in json document editor
 * document update no longer reload all results
