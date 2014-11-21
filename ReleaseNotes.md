@@ -1,4 +1,4 @@
-NBMongo 8.0.0 (not released yet)
+NBMongo 8.0.0
 =============
 
 Bugfixes
