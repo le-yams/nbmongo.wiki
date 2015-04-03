@@ -1,3 +1,23 @@
+NBMongo 8.0.2
+=============
+
+Features
+--------
+* Update mongo driver (2.13) giving mongodb 3.0 compatibility
+
+
+
+NBMongo 8.0.1
+=============
+
+Bugfixes
+--------
+* documents without "_id" field properly displayed (like in system.indexes collections)
+* fix error on displaying startup_log
+* Collection view doesn't reset anymore when changing editor tab
+
+
+
 NBMongo 8.0.0
 =============
 
