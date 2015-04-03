@@ -1,4 +1,4 @@
-NBMongo 8.0.2
+[NBMongo 8.0.2](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.0.2)
 =============
 
 Features
@@ -7,7 +7,7 @@ Features
 
 
 
-NBMongo 8.0.1
+[NBMongo 8.0.1](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.0.1)
 =============
 
 Bugfixes
@@ -18,7 +18,7 @@ Bugfixes
 
 
 
-NBMongo 8.0.0
+[NBMongo 8.0.0](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.0.0)
 =============
 
 Bugfixes
@@ -40,7 +40,7 @@ Features
 
 
 
-NBMongo 1.4.0
+[NBMongo 1.4.0](https://github.com/le-yams/netbeans-mongodb/releases/tag/netbeans-mongodb-1.4.0)
 =============
 
 Bugfixes
@@ -60,7 +60,7 @@ Features
 
 
 
-NBMongo 1.3.0
+[NBMongo 1.3.0](https://github.com/le-yams/netbeans-mongodb/releases/tag/netbeans-mongodb-1.3.0)
 =============
 
 Bugfixes
@@ -85,7 +85,7 @@ Features
 
 
 
-NBMongo 1.2.0
+[NBMongo 1.2.0](https://github.com/le-yams/netbeans-mongodb/releases/tag/netbeans-mongodb-1.2.0)
 =============
 
 Features
