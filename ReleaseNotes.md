@@ -1,3 +1,60 @@
+[NBMongo 8.1.4](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.1.4)
+=============
+
+Bugfixes
+--------
+* fix #41 (NullPointerException on database name validation)
+* fix json editor search issue for windows systems
+
+
+
+[NBMongo 8.1.3](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.1.3)
+=============
+
+Bugfixes
+--------
+* fix #37 (Exception due to unauthorized stats command failure)
+
+
+
+[NBMongo 8.1.2](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.1.2)
+=============
+
+Bugfixes
+--------
+* fix #35 (Can't connect without permission to list databases)
+
+
+
+[NBMongo 8.1.1](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.1.1)
+=============
+
+Bugfixes
+--------
+* fix #28 (backslashes lost in json editor)
+
+
+
+[NBMongo 8.1.0](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.1.0)
+=============
+
+Features
+--------
+* Add "copy key/value pair" action in result view
+* Add a "clear collection" action
+* Indexes management
+* Map/Reduce window (merged from mongonb)
+* Add database stats (database properties windows, merged from mongonb)
+* Add collections stats (collection properties windows, merged from mongonb)
+
+Bugfixes
+--------
+* empty collection result view displayed "Page 1 of 0"
+* new connection name validation wasn't triggered on name field change
+* connection node mongo uri property wasn't displayed when connected
+
+
+
 [NBMongo 8.0.2](https://github.com/le-yams/netbeans-mongodb/releases/tag/nbmongo-8.0.2)
 =============
 
